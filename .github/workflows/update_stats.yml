@@ -24,10 +24,10 @@ jobs:
       - name: Pull latest changes
         run: git pull origin main
 
-      - name: Set up Python 3.9
+      - name: Set up Python 3.12
         uses: actions/setup-python@v5
         with:
-          python-version: "3.9"
+          python-version: "3.12"
 
       - name: Install Python Dependencies
         run: pip install requests tenacity python-dateutil
