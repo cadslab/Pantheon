@@ -7,19 +7,19 @@
     "score_components": {
       "time_activity": {
         "sub_scores": [
-          96.67,
           100.0,
-          83.33,
           100.0,
-          90.0,
-          100.0
+          100.0,
+          100.0,
+          86.67,
+          96.67
         ],
-        "average_score": 95.0
+        "average_score": 97.22
       },
-      "developer_activity_score": 97.13,
+      "developer_activity_score": 97.53,
       "community_activity_score": 100,
-      "raw_weighted_total": 97.14,
-      "base_total_after_age_penalty": 97.14
+      "raw_weighted_total": 98.15,
+      "base_total_after_age_penalty": 98.15
     },
     "increment_data": {
       "inc_1d": {
@@ -45,10 +45,10 @@
       }
     },
     "heat_result": {
-      "heat_1d": 48.57,
-      "heat_3d": 48.57,
-      "heat_7d": 48.57,
-      "total_heat": 48.57
+      "heat_1d": 49.07,
+      "heat_3d": 49.07,
+      "heat_7d": 49.07,
+      "total_heat": 49.07
     }
   },
   {
@@ -68,10 +68,10 @@
         ],
         "average_score": 100.0
       },
-      "developer_activity_score": 88.06,
+      "developer_activity_score": 88.22,
       "community_activity_score": 100,
-      "raw_weighted_total": 96.42,
-      "base_total_after_age_penalty": 96.42
+      "raw_weighted_total": 96.47,
+      "base_total_after_age_penalty": 96.47
     },
     "increment_data": {
       "inc_1d": {
@@ -97,10 +97,10 @@
       }
     },
     "heat_result": {
-      "heat_1d": 48.21,
-      "heat_3d": 48.21,
-      "heat_7d": 48.21,
-      "total_heat": 48.21
+      "heat_1d": 48.23,
+      "heat_3d": 48.23,
+      "heat_7d": 48.23,
+      "total_heat": 48.23
     }
   },
   {
@@ -120,10 +120,10 @@
         ],
         "average_score": 98.89
       },
-      "developer_activity_score": 77.49,
+      "developer_activity_score": 84.02,
       "community_activity_score": 100,
-      "raw_weighted_total": 92.8,
-      "base_total_after_age_penalty": 92.8
+      "raw_weighted_total": 94.76,
+      "base_total_after_age_penalty": 94.76
     },
     "increment_data": {
       "inc_1d": {
@@ -149,10 +149,62 @@
       }
     },
     "heat_result": {
-      "heat_1d": 46.4,
-      "heat_3d": 46.4,
-      "heat_7d": 46.4,
-      "total_heat": 46.4
+      "heat_1d": 47.38,
+      "heat_3d": 47.38,
+      "heat_7d": 47.38,
+      "total_heat": 47.38
+    }
+  },
+  {
+    "repo": "HKUDS/DeepTutor",
+    "calculated_at": "20261229",
+    "created_at": "2025-12-28T15:35:54Z",
+    "age_penalty": 1.0,
+    "score_components": {
+      "time_activity": {
+        "sub_scores": [
+          100.0,
+          100.0,
+          100.0,
+          100.0,
+          100.0,
+          100.0
+        ],
+        "average_score": 100.0
+      },
+      "developer_activity_score": 65.36,
+      "community_activity_score": 100,
+      "raw_weighted_total": 89.61,
+      "base_total_after_age_penalty": 89.61
+    },
+    "increment_data": {
+      "inc_1d": {
+        "stars": null,
+        "forks": null,
+        "commits": null,
+        "closed_prs": null,
+        "closed_issues": null
+      },
+      "inc_3d": {
+        "stars": null,
+        "forks": null,
+        "commits": null,
+        "closed_prs": null,
+        "closed_issues": null
+      },
+      "inc_7d": {
+        "stars": null,
+        "forks": null,
+        "commits": null,
+        "closed_prs": null,
+        "closed_issues": null
+      }
+    },
+    "heat_result": {
+      "heat_1d": 44.8,
+      "heat_3d": 44.8,
+      "heat_7d": 44.8,
+      "total_heat": 44.8
     }
   },
   {
@@ -163,19 +215,19 @@
     "score_components": {
       "time_activity": {
         "sub_scores": [
-          76.67,
           100.0,
-          13.33,
+          96.67,
+          10.0,
           100.0,
-          100.0,
+          66.67,
           100.0
         ],
-        "average_score": 81.67
+        "average_score": 78.89
       },
-      "developer_activity_score": 91.99,
+      "developer_activity_score": 91.29,
       "community_activity_score": 100,
-      "raw_weighted_total": 90.26,
-      "base_total_after_age_penalty": 90.26
+      "raw_weighted_total": 88.94,
+      "base_total_after_age_penalty": 88.94
     },
     "increment_data": {
       "inc_1d": {
@@ -201,10 +253,10 @@
       }
     },
     "heat_result": {
-      "heat_1d": 45.13,
-      "heat_3d": 45.13,
-      "heat_7d": 45.13,
-      "total_heat": 45.13
+      "heat_1d": 44.47,
+      "heat_3d": 44.47,
+      "heat_7d": 44.47,
+      "total_heat": 44.47
     }
   },
   {
@@ -216,18 +268,18 @@
       "time_activity": {
         "sub_scores": [
           100.0,
-          86.67,
+          83.33,
+          73.33,
+          83.33,
           76.67,
-          86.67,
-          80.0,
-          83.33
+          100.0
         ],
-        "average_score": 85.56
+        "average_score": 86.11
       },
       "developer_activity_score": 79.91,
       "community_activity_score": 100,
-      "raw_weighted_total": 88.2,
-      "base_total_after_age_penalty": 88.2
+      "raw_weighted_total": 88.42,
+      "base_total_after_age_penalty": 88.42
     },
     "increment_data": {
       "inc_1d": {
@@ -253,114 +305,10 @@
       }
     },
     "heat_result": {
-      "heat_1d": 44.1,
-      "heat_3d": 44.1,
-      "heat_7d": 44.1,
-      "total_heat": 44.1
-    }
-  },
-  {
-    "repo": "HKUDS/DeepTutor",
-    "calculated_at": "20261229",
-    "created_at": "2025-12-28T15:35:54Z",
-    "age_penalty": 1.0,
-    "score_components": {
-      "time_activity": {
-        "sub_scores": [
-          73.33,
-          100.0,
-          93.33,
-          100.0,
-          93.33,
-          100.0
-        ],
-        "average_score": 93.33
-      },
-      "developer_activity_score": 66.1,
-      "community_activity_score": 100,
-      "raw_weighted_total": 87.16,
-      "base_total_after_age_penalty": 87.16
-    },
-    "increment_data": {
-      "inc_1d": {
-        "stars": null,
-        "forks": null,
-        "commits": null,
-        "closed_prs": null,
-        "closed_issues": null
-      },
-      "inc_3d": {
-        "stars": null,
-        "forks": null,
-        "commits": null,
-        "closed_prs": null,
-        "closed_issues": null
-      },
-      "inc_7d": {
-        "stars": null,
-        "forks": null,
-        "commits": null,
-        "closed_prs": null,
-        "closed_issues": null
-      }
-    },
-    "heat_result": {
-      "heat_1d": 43.58,
-      "heat_3d": 43.58,
-      "heat_7d": 43.58,
-      "total_heat": 43.58
-    }
-  },
-  {
-    "repo": "PKU-YuanGroup/OpenAI4S",
-    "calculated_at": "20261229",
-    "created_at": "2026-07-06T00:34:35Z",
-    "age_penalty": 1.0,
-    "score_components": {
-      "time_activity": {
-        "sub_scores": [
-          96.67,
-          0.0,
-          0.0,
-          100.0,
-          86.67,
-          90.0
-        ],
-        "average_score": 62.22
-      },
-      "developer_activity_score": 98.85,
-      "community_activity_score": 100,
-      "raw_weighted_total": 84.54,
-      "base_total_after_age_penalty": 84.54
-    },
-    "increment_data": {
-      "inc_1d": {
-        "stars": null,
-        "forks": null,
-        "commits": null,
-        "closed_prs": null,
-        "closed_issues": null
-      },
-      "inc_3d": {
-        "stars": null,
-        "forks": null,
-        "commits": null,
-        "closed_prs": null,
-        "closed_issues": null
-      },
-      "inc_7d": {
-        "stars": null,
-        "forks": null,
-        "commits": null,
-        "closed_prs": null,
-        "closed_issues": null
-      }
-    },
-    "heat_result": {
-      "heat_1d": 42.27,
-      "heat_3d": 42.27,
-      "heat_7d": 42.27,
-      "total_heat": 42.27
+      "heat_1d": 44.21,
+      "heat_3d": 44.21,
+      "heat_7d": 44.21,
+      "total_heat": 44.21
     }
   },
   {
@@ -372,18 +320,18 @@
       "time_activity": {
         "sub_scores": [
           100.0,
-          93.33,
-          0.0,
           100.0,
+          100.0,
+          0.0,
           0.0,
           100.0
         ],
-        "average_score": 65.56
+        "average_score": 66.67
       },
-      "developer_activity_score": 90.0,
+      "developer_activity_score": 96.92,
       "community_activity_score": 100,
-      "raw_weighted_total": 83.22,
-      "base_total_after_age_penalty": 83.22
+      "raw_weighted_total": 85.74,
+      "base_total_after_age_penalty": 85.74
     },
     "increment_data": {
       "inc_1d": {
@@ -409,10 +357,166 @@
       }
     },
     "heat_result": {
-      "heat_1d": 41.61,
-      "heat_3d": 41.61,
-      "heat_7d": 41.61,
-      "total_heat": 41.61
+      "heat_1d": 42.87,
+      "heat_3d": 42.87,
+      "heat_7d": 42.87,
+      "total_heat": 42.87
+    }
+  },
+  {
+    "repo": "PKU-YuanGroup/OpenAI4S",
+    "calculated_at": "20261229",
+    "created_at": "2026-07-06T00:34:35Z",
+    "age_penalty": 1.0,
+    "score_components": {
+      "time_activity": {
+        "sub_scores": [
+          100.0,
+          0.0,
+          0.0,
+          100.0,
+          83.33,
+          86.67
+        ],
+        "average_score": 61.67
+      },
+      "developer_activity_score": 96.67,
+      "community_activity_score": 100,
+      "raw_weighted_total": 83.67,
+      "base_total_after_age_penalty": 83.67
+    },
+    "increment_data": {
+      "inc_1d": {
+        "stars": null,
+        "forks": null,
+        "commits": null,
+        "closed_prs": null,
+        "closed_issues": null
+      },
+      "inc_3d": {
+        "stars": null,
+        "forks": null,
+        "commits": null,
+        "closed_prs": null,
+        "closed_issues": null
+      },
+      "inc_7d": {
+        "stars": null,
+        "forks": null,
+        "commits": null,
+        "closed_prs": null,
+        "closed_issues": null
+      }
+    },
+    "heat_result": {
+      "heat_1d": 41.83,
+      "heat_3d": 41.83,
+      "heat_7d": 41.83,
+      "total_heat": 41.83
+    }
+  },
+  {
+    "repo": "Galaxy-Dawn/claude-scholar",
+    "calculated_at": "20261229",
+    "created_at": "2026-01-27T10:32:17Z",
+    "age_penalty": 1.0,
+    "score_components": {
+      "time_activity": {
+        "sub_scores": [
+          100.0,
+          0.0,
+          100.0,
+          100.0,
+          0.0,
+          100.0
+        ],
+        "average_score": 66.67
+      },
+      "developer_activity_score": 86.67,
+      "community_activity_score": 100,
+      "raw_weighted_total": 82.67,
+      "base_total_after_age_penalty": 82.67
+    },
+    "increment_data": {
+      "inc_1d": {
+        "stars": null,
+        "forks": null,
+        "commits": null,
+        "closed_prs": null,
+        "closed_issues": null
+      },
+      "inc_3d": {
+        "stars": null,
+        "forks": null,
+        "commits": null,
+        "closed_prs": null,
+        "closed_issues": null
+      },
+      "inc_7d": {
+        "stars": null,
+        "forks": null,
+        "commits": null,
+        "closed_prs": null,
+        "closed_issues": null
+      }
+    },
+    "heat_result": {
+      "heat_1d": 41.33,
+      "heat_3d": 41.33,
+      "heat_7d": 41.33,
+      "total_heat": 41.33
+    }
+  },
+  {
+    "repo": "wanshuiyin/Auto-claude-code-research-in-sleep",
+    "calculated_at": "20261229",
+    "created_at": "2026-03-10T07:31:45Z",
+    "age_penalty": 1.0,
+    "score_components": {
+      "time_activity": {
+        "sub_scores": [
+          100.0,
+          100.0,
+          96.67,
+          100.0,
+          0.0,
+          100.0
+        ],
+        "average_score": 82.78
+      },
+      "developer_activity_score": 56.31,
+      "community_activity_score": 100,
+      "raw_weighted_total": 80.0,
+      "base_total_after_age_penalty": 80.0
+    },
+    "increment_data": {
+      "inc_1d": {
+        "stars": null,
+        "forks": null,
+        "commits": null,
+        "closed_prs": null,
+        "closed_issues": null
+      },
+      "inc_3d": {
+        "stars": null,
+        "forks": null,
+        "commits": null,
+        "closed_prs": null,
+        "closed_issues": null
+      },
+      "inc_7d": {
+        "stars": null,
+        "forks": null,
+        "commits": null,
+        "closed_prs": null,
+        "closed_issues": null
+      }
+    },
+    "heat_result": {
+      "heat_1d": 40.0,
+      "heat_3d": 40.0,
+      "heat_7d": 40.0,
+      "total_heat": 40.0
     }
   },
   {
@@ -423,19 +527,19 @@
     "score_components": {
       "time_activity": {
         "sub_scores": [
-          6.67,
-          96.67,
-          16.67,
-          96.67,
+          3.33,
+          93.33,
+          13.33,
+          93.33,
           0.0,
-          100.0
+          96.67
         ],
-        "average_score": 52.78
+        "average_score": 50.0
       },
       "developer_activity_score": 92.75,
       "community_activity_score": 100,
-      "raw_weighted_total": 78.94,
-      "base_total_after_age_penalty": 78.94
+      "raw_weighted_total": 77.83,
+      "base_total_after_age_penalty": 77.83
     },
     "increment_data": {
       "inc_1d": {
@@ -461,10 +565,10 @@
       }
     },
     "heat_result": {
-      "heat_1d": 39.47,
-      "heat_3d": 39.47,
-      "heat_7d": 39.47,
-      "total_heat": 39.47
+      "heat_1d": 38.91,
+      "heat_3d": 38.91,
+      "heat_7d": 38.91,
+      "total_heat": 38.91
     }
   },
   {
@@ -475,19 +579,19 @@
     "score_components": {
       "time_activity": {
         "sub_scores": [
-          66.67,
-          96.67,
+          63.33,
+          93.33,
           0.0,
           100.0,
-          100.0,
+          96.67,
           96.67
         ],
-        "average_score": 76.67
+        "average_score": 75.0
       },
       "developer_activity_score": 57.83,
       "community_activity_score": 100,
-      "raw_weighted_total": 78.01,
-      "base_total_after_age_penalty": 78.01
+      "raw_weighted_total": 77.35,
+      "base_total_after_age_penalty": 77.35
     },
     "increment_data": {
       "inc_1d": {
@@ -513,10 +617,10 @@
       }
     },
     "heat_result": {
-      "heat_1d": 39.01,
-      "heat_3d": 39.01,
-      "heat_7d": 39.01,
-      "total_heat": 39.01
+      "heat_1d": 38.67,
+      "heat_3d": 38.67,
+      "heat_7d": 38.67,
+      "total_heat": 38.67
     }
   },
   {
@@ -528,18 +632,18 @@
       "time_activity": {
         "sub_scores": [
           100.0,
-          83.33,
+          80.0,
           0.0,
-          93.33,
+          90.0,
           0.0,
-          100.0
+          96.67
         ],
-        "average_score": 62.78
+        "average_score": 61.11
       },
       "developer_activity_score": 74.69,
       "community_activity_score": 100,
-      "raw_weighted_total": 77.52,
-      "base_total_after_age_penalty": 77.52
+      "raw_weighted_total": 76.85,
+      "base_total_after_age_penalty": 76.85
     },
     "increment_data": {
       "inc_1d": {
@@ -565,10 +669,10 @@
       }
     },
     "heat_result": {
-      "heat_1d": 38.76,
-      "heat_3d": 38.76,
-      "heat_7d": 38.76,
-      "total_heat": 38.76
+      "heat_1d": 38.43,
+      "heat_3d": 38.43,
+      "heat_7d": 38.43,
+      "total_heat": 38.43
     }
   },
   {
@@ -579,19 +683,19 @@
     "score_components": {
       "time_activity": {
         "sub_scores": [
-          96.67,
-          90.0,
-          60.0,
+          93.33,
+          86.67,
+          56.67,
           0.0,
           0.0,
-          16.67
+          13.33
         ],
-        "average_score": 43.89
+        "average_score": 41.67
       },
       "developer_activity_score": 99.84,
       "community_activity_score": 100,
-      "raw_weighted_total": 77.51,
-      "base_total_after_age_penalty": 77.51
+      "raw_weighted_total": 76.62,
+      "base_total_after_age_penalty": 76.62
     },
     "increment_data": {
       "inc_1d": {
@@ -617,10 +721,10 @@
       }
     },
     "heat_result": {
-      "heat_1d": 38.75,
-      "heat_3d": 38.75,
-      "heat_7d": 38.75,
-      "total_heat": 38.75
+      "heat_1d": 38.31,
+      "heat_3d": 38.31,
+      "heat_7d": 38.31,
+      "total_heat": 38.31
     }
   },
   {
@@ -632,18 +736,18 @@
       "time_activity": {
         "sub_scores": [
           0.0,
-          80.0,
-          63.33,
-          73.33,
-          100.0,
+          76.67,
+          60.0,
+          70.0,
+          96.67,
           100.0
         ],
-        "average_score": 69.44
+        "average_score": 67.22
       },
       "developer_activity_score": 59.51,
       "community_activity_score": 100,
-      "raw_weighted_total": 75.63,
-      "base_total_after_age_penalty": 75.63
+      "raw_weighted_total": 74.74,
+      "base_total_after_age_penalty": 74.74
     },
     "increment_data": {
       "inc_1d": {
@@ -669,62 +773,10 @@
       }
     },
     "heat_result": {
-      "heat_1d": 37.82,
-      "heat_3d": 37.82,
-      "heat_7d": 37.82,
-      "total_heat": 37.82
-    }
-  },
-  {
-    "repo": "Galaxy-Dawn/claude-scholar",
-    "calculated_at": "20261229",
-    "created_at": "2026-01-27T10:32:17Z",
-    "age_penalty": 1.0,
-    "score_components": {
-      "time_activity": {
-        "sub_scores": [
-          80.0,
-          100.0,
-          80.0,
-          100.0,
-          0.0,
-          100.0
-        ],
-        "average_score": 76.67
-      },
-      "developer_activity_score": 46.1,
-      "community_activity_score": 100,
-      "raw_weighted_total": 74.5,
-      "base_total_after_age_penalty": 74.5
-    },
-    "increment_data": {
-      "inc_1d": {
-        "stars": null,
-        "forks": null,
-        "commits": null,
-        "closed_prs": null,
-        "closed_issues": null
-      },
-      "inc_3d": {
-        "stars": null,
-        "forks": null,
-        "commits": null,
-        "closed_prs": null,
-        "closed_issues": null
-      },
-      "inc_7d": {
-        "stars": null,
-        "forks": null,
-        "commits": null,
-        "closed_prs": null,
-        "closed_issues": null
-      }
-    },
-    "heat_result": {
-      "heat_1d": 37.25,
-      "heat_3d": 37.25,
-      "heat_7d": 37.25,
-      "total_heat": 37.25
+      "heat_1d": 37.37,
+      "heat_3d": 37.37,
+      "heat_7d": 37.37,
+      "total_heat": 37.37
     }
   },
   {
@@ -736,18 +788,18 @@
       "time_activity": {
         "sub_scores": [
           0.0,
-          100.0,
+          96.67,
           0.0,
-          100.0,
+          96.67,
           0.0,
-          96.67
+          93.33
         ],
-        "average_score": 49.44
+        "average_score": 47.78
       },
       "developer_activity_score": 81.65,
       "community_activity_score": 100,
-      "raw_weighted_total": 74.27,
-      "base_total_after_age_penalty": 74.27
+      "raw_weighted_total": 73.6,
+      "base_total_after_age_penalty": 73.6
     },
     "increment_data": {
       "inc_1d": {
@@ -773,10 +825,10 @@
       }
     },
     "heat_result": {
-      "heat_1d": 37.14,
-      "heat_3d": 37.14,
-      "heat_7d": 37.14,
-      "total_heat": 37.14
+      "heat_1d": 36.8,
+      "heat_3d": 36.8,
+      "heat_7d": 36.8,
+      "total_heat": 36.8
     }
   },
   {
@@ -787,12 +839,12 @@
     "score_components": {
       "time_activity": {
         "sub_scores": [
-          30.0,
-          100.0,
+          26.67,
+          96.67,
           0.0,
           0.0,
           0.0,
-          93.33
+          100.0
         ],
         "average_score": 37.22
       },
@@ -839,19 +891,19 @@
     "score_components": {
       "time_activity": {
         "sub_scores": [
-          16.67,
-          93.33,
+          13.33,
+          90.0,
           0.0,
-          93.33,
+          90.0,
           0.0,
-          90.0
+          86.67
         ],
-        "average_score": 48.89
+        "average_score": 46.67
       },
       "developer_activity_score": 68.2,
       "community_activity_score": 100,
-      "raw_weighted_total": 70.02,
-      "base_total_after_age_penalty": 70.02
+      "raw_weighted_total": 69.13,
+      "base_total_after_age_penalty": 69.13
     },
     "increment_data": {
       "inc_1d": {
@@ -877,10 +929,10 @@
       }
     },
     "heat_result": {
-      "heat_1d": 35.01,
-      "heat_3d": 35.01,
-      "heat_7d": 35.01,
-      "total_heat": 35.01
+      "heat_1d": 34.56,
+      "heat_3d": 34.56,
+      "heat_7d": 34.56,
+      "total_heat": 34.56
     }
   },
   {
@@ -891,19 +943,19 @@
     "score_components": {
       "time_activity": {
         "sub_scores": [
-          56.67,
-          10.0,
-          56.67,
-          46.67,
+          53.33,
+          6.67,
+          53.33,
+          43.33,
           0.0,
-          100.0
+          96.67
         ],
-        "average_score": 45.0
+        "average_score": 42.22
       },
       "developer_activity_score": 67.58,
       "community_activity_score": 100,
-      "raw_weighted_total": 68.27,
-      "base_total_after_age_penalty": 68.27
+      "raw_weighted_total": 67.16,
+      "base_total_after_age_penalty": 67.16
     },
     "increment_data": {
       "inc_1d": {
@@ -929,10 +981,10 @@
       }
     },
     "heat_result": {
-      "heat_1d": 34.14,
-      "heat_3d": 34.14,
-      "heat_7d": 34.14,
-      "total_heat": 34.14
+      "heat_1d": 33.58,
+      "heat_3d": 33.58,
+      "heat_7d": 33.58,
+      "total_heat": 33.58
     }
   },
   {
@@ -944,18 +996,18 @@
       "time_activity": {
         "sub_scores": [
           0.0,
-          53.33,
+          50.0,
           0.0,
-          40.0,
+          36.67,
           0.0,
-          83.33
+          80.0
         ],
-        "average_score": 29.44
+        "average_score": 27.78
       },
       "developer_activity_score": 86.72,
       "community_activity_score": 100,
-      "raw_weighted_total": 67.79,
-      "base_total_after_age_penalty": 67.79
+      "raw_weighted_total": 67.13,
+      "base_total_after_age_penalty": 67.13
     },
     "increment_data": {
       "inc_1d": {
@@ -981,10 +1033,10 @@
       }
     },
     "heat_result": {
-      "heat_1d": 33.9,
-      "heat_3d": 33.9,
-      "heat_7d": 33.9,
-      "total_heat": 33.9
+      "heat_1d": 33.56,
+      "heat_3d": 33.56,
+      "heat_7d": 33.56,
+      "total_heat": 33.56
     }
   },
   {
@@ -1040,26 +1092,26 @@
     }
   },
   {
-    "repo": "beita6969/ScienceClaw",
+    "repo": "Human-Agent-Society/CORAL",
     "calculated_at": "20261229",
-    "created_at": "2026-03-11T12:17:51Z",
+    "created_at": "2026-03-16T08:25:25Z",
     "age_penalty": 1.0,
     "score_components": {
       "time_activity": {
         "sub_scores": [
           0.0,
-          53.33,
+          96.67,
           0.0,
-          100.0,
-          100.0,
-          63.33
+          73.33,
+          0.0,
+          100.0
         ],
-        "average_score": 52.78
+        "average_score": 45.0
       },
-      "developer_activity_score": 48.51,
+      "developer_activity_score": 59.5,
       "community_activity_score": 100,
-      "raw_weighted_total": 65.66,
-      "base_total_after_age_penalty": 65.66
+      "raw_weighted_total": 65.85,
+      "base_total_after_age_penalty": 65.85
     },
     "increment_data": {
       "inc_1d": {
@@ -1085,30 +1137,30 @@
       }
     },
     "heat_result": {
-      "heat_1d": 32.83,
-      "heat_3d": 32.83,
-      "heat_7d": 32.83,
-      "total_heat": 32.83
+      "heat_1d": 32.92,
+      "heat_3d": 32.92,
+      "heat_7d": 32.92,
+      "total_heat": 32.92
     }
   },
   {
-    "repo": "sapientinc/PRAXIST",
+    "repo": "beita6969/ScienceClaw",
     "calculated_at": "20261229",
-    "created_at": "2026-08-27T14:20:58Z",
+    "created_at": "2026-03-11T12:17:51Z",
     "age_penalty": 1.0,
     "score_components": {
       "time_activity": {
         "sub_scores": [
           0.0,
-          66.67,
+          53.33,
           0.0,
-          40.0,
-          66.67,
-          40.0
+          100.0,
+          96.67,
+          60.0
         ],
-        "average_score": 35.56
+        "average_score": 51.67
       },
-      "developer_activity_score": 70.0,
+      "developer_activity_score": 48.51,
       "community_activity_score": 100,
       "raw_weighted_total": 65.22,
       "base_total_after_age_penalty": 65.22
@@ -1144,26 +1196,26 @@
     }
   },
   {
-    "repo": "Human-Agent-Society/CORAL",
+    "repo": "sapientinc/PRAXIST",
     "calculated_at": "20261229",
-    "created_at": "2026-03-16T08:25:25Z",
+    "created_at": "2026-08-27T14:20:58Z",
     "age_penalty": 1.0,
     "score_components": {
       "time_activity": {
         "sub_scores": [
           0.0,
-          100.0,
+          63.33,
           0.0,
-          76.67,
-          0.0,
-          76.67
+          36.67,
+          63.33,
+          36.67
         ],
-        "average_score": 42.22
+        "average_score": 33.33
       },
-      "developer_activity_score": 59.5,
+      "developer_activity_score": 70.0,
       "community_activity_score": 100,
-      "raw_weighted_total": 64.74,
-      "base_total_after_age_penalty": 64.74
+      "raw_weighted_total": 64.33,
+      "base_total_after_age_penalty": 64.33
     },
     "increment_data": {
       "inc_1d": {
@@ -1189,10 +1241,10 @@
       }
     },
     "heat_result": {
-      "heat_1d": 32.37,
-      "heat_3d": 32.37,
-      "heat_7d": 32.37,
-      "total_heat": 32.37
+      "heat_1d": 32.17,
+      "heat_3d": 32.17,
+      "heat_7d": 32.17,
+      "total_heat": 32.17
     }
   },
   {
@@ -1204,18 +1256,18 @@
       "time_activity": {
         "sub_scores": [
           0.0,
-          70.0,
+          66.67,
           0.0,
-          40.0,
+          36.67,
           0.0,
-          83.33
+          80.0
         ],
-        "average_score": 32.22
+        "average_score": 30.56
       },
       "developer_activity_score": 67.05,
       "community_activity_score": 100,
-      "raw_weighted_total": 63.0,
-      "base_total_after_age_penalty": 63.0
+      "raw_weighted_total": 62.34,
+      "base_total_after_age_penalty": 62.34
     },
     "increment_data": {
       "inc_1d": {
@@ -1241,62 +1293,10 @@
       }
     },
     "heat_result": {
-      "heat_1d": 31.5,
-      "heat_3d": 31.5,
-      "heat_7d": 31.5,
-      "total_heat": 31.5
-    }
-  },
-  {
-    "repo": "lbx154/Argus",
-    "calculated_at": "20261229",
-    "created_at": "2026-08-05T16:29:46Z",
-    "age_penalty": 1.0,
-    "score_components": {
-      "time_activity": {
-        "sub_scores": [
-          100.0,
-          0.0,
-          0.0,
-          0.0,
-          60.0,
-          0.0
-        ],
-        "average_score": 26.67
-      },
-      "developer_activity_score": 71.76,
-      "community_activity_score": 100,
-      "raw_weighted_total": 62.2,
-      "base_total_after_age_penalty": 62.2
-    },
-    "increment_data": {
-      "inc_1d": {
-        "stars": null,
-        "forks": null,
-        "commits": null,
-        "closed_prs": null,
-        "closed_issues": null
-      },
-      "inc_3d": {
-        "stars": null,
-        "forks": null,
-        "commits": null,
-        "closed_prs": null,
-        "closed_issues": null
-      },
-      "inc_7d": {
-        "stars": null,
-        "forks": null,
-        "commits": null,
-        "closed_prs": null,
-        "closed_issues": null
-      }
-    },
-    "heat_result": {
-      "heat_1d": 31.1,
-      "heat_3d": 31.1,
-      "heat_7d": 31.1,
-      "total_heat": 31.1
+      "heat_1d": 31.17,
+      "heat_3d": 31.17,
+      "heat_7d": 31.17,
+      "total_heat": 31.17
     }
   },
   {
@@ -1312,14 +1312,14 @@
           0.0,
           0.0,
           0.0,
-          80.0
+          76.67
         ],
-        "average_score": 13.33
+        "average_score": 12.78
       },
       "developer_activity_score": 78.85,
       "community_activity_score": 100,
-      "raw_weighted_total": 58.99,
-      "base_total_after_age_penalty": 58.99
+      "raw_weighted_total": 58.77,
+      "base_total_after_age_penalty": 58.77
     },
     "increment_data": {
       "inc_1d": {
@@ -1345,10 +1345,10 @@
       }
     },
     "heat_result": {
-      "heat_1d": 29.49,
-      "heat_3d": 29.49,
-      "heat_7d": 29.49,
-      "total_heat": 29.49
+      "heat_1d": 29.38,
+      "heat_3d": 29.38,
+      "heat_7d": 29.38,
+      "total_heat": 29.38
     }
   },
   {
@@ -1362,16 +1362,16 @@
           0.0,
           0.0,
           0.0,
-          86.67,
+          83.33,
           0.0,
-          86.67
+          83.33
         ],
-        "average_score": 28.89
+        "average_score": 27.78
       },
       "developer_activity_score": 78.37,
       "community_activity_score": 100,
-      "raw_weighted_total": 65.07,
-      "base_total_after_age_penalty": 58.56
+      "raw_weighted_total": 64.62,
+      "base_total_after_age_penalty": 58.16
     },
     "increment_data": {
       "inc_1d": {
@@ -1397,10 +1397,10 @@
       }
     },
     "heat_result": {
-      "heat_1d": 29.28,
-      "heat_3d": 29.28,
-      "heat_7d": 29.28,
-      "total_heat": 29.28
+      "heat_1d": 29.08,
+      "heat_3d": 29.08,
+      "heat_7d": 29.08,
+      "total_heat": 29.08
     }
   },
   {
@@ -1416,14 +1416,14 @@
           0.0,
           0.0,
           0.0,
-          43.33
+          40.0
         ],
-        "average_score": 7.22
+        "average_score": 6.67
       },
       "developer_activity_score": 88.57,
-      "community_activity_score": 93.4,
-      "raw_weighted_total": 57.48,
-      "base_total_after_age_penalty": 57.48
+      "community_activity_score": 93.75,
+      "raw_weighted_total": 57.36,
+      "base_total_after_age_penalty": 57.36
     },
     "increment_data": {
       "inc_1d": {
@@ -1449,10 +1449,10 @@
       }
     },
     "heat_result": {
-      "heat_1d": 28.74,
-      "heat_3d": 28.74,
-      "heat_7d": 28.74,
-      "total_heat": 28.74
+      "heat_1d": 28.68,
+      "heat_3d": 28.68,
+      "heat_7d": 28.68,
+      "total_heat": 28.68
     }
   },
   {
@@ -1463,19 +1463,19 @@
     "score_components": {
       "time_activity": {
         "sub_scores": [
-          100.0,
-          20.0,
+          96.67,
+          16.67,
           0.0,
           0.0,
           0.0,
-          100.0
+          96.67
         ],
-        "average_score": 36.67
+        "average_score": 35.0
       },
       "developer_activity_score": 73.33,
-      "community_activity_score": 64.65,
-      "raw_weighted_total": 56.06,
-      "base_total_after_age_penalty": 56.06
+      "community_activity_score": 65.0,
+      "raw_weighted_total": 55.5,
+      "base_total_after_age_penalty": 55.5
     },
     "increment_data": {
       "inc_1d": {
@@ -1501,10 +1501,10 @@
       }
     },
     "heat_result": {
-      "heat_1d": 28.03,
-      "heat_3d": 28.03,
-      "heat_7d": 28.03,
-      "total_heat": 28.03
+      "heat_1d": 27.75,
+      "heat_3d": 27.75,
+      "heat_7d": 27.75,
+      "total_heat": 27.75
     }
   },
   {
@@ -1516,18 +1516,18 @@
       "time_activity": {
         "sub_scores": [
           0.0,
-          100.0,
-          0.0,
           96.67,
+          0.0,
+          100.0,
           0.0,
           100.0
         ],
         "average_score": 49.44
       },
-      "developer_activity_score": 39.41,
+      "developer_activity_score": 38.9,
       "community_activity_score": 100,
-      "raw_weighted_total": 61.6,
-      "base_total_after_age_penalty": 54.83
+      "raw_weighted_total": 61.45,
+      "base_total_after_age_penalty": 54.69
     },
     "increment_data": {
       "inc_1d": {
@@ -1553,10 +1553,10 @@
       }
     },
     "heat_result": {
-      "heat_1d": 27.41,
-      "heat_3d": 27.41,
-      "heat_7d": 27.41,
-      "total_heat": 27.41
+      "heat_1d": 27.34,
+      "heat_3d": 27.34,
+      "heat_7d": 27.34,
+      "total_heat": 27.34
     }
   },
   {
@@ -1568,18 +1568,18 @@
       "time_activity": {
         "sub_scores": [
           0.0,
-          100.0,
-          0.0,
           96.67,
+          0.0,
+          100.0,
           0.0,
           100.0
         ],
         "average_score": 49.44
       },
-      "developer_activity_score": 39.41,
+      "developer_activity_score": 38.9,
       "community_activity_score": 100,
-      "raw_weighted_total": 61.6,
-      "base_total_after_age_penalty": 54.83
+      "raw_weighted_total": 61.45,
+      "base_total_after_age_penalty": 54.69
     },
     "increment_data": {
       "inc_1d": {
@@ -1605,270 +1605,10 @@
       }
     },
     "heat_result": {
-      "heat_1d": 27.41,
-      "heat_3d": 27.41,
-      "heat_7d": 27.41,
-      "total_heat": 27.41
-    }
-  },
-  {
-    "repo": "Leey21/awesome-ai-research-writing",
-    "calculated_at": "20261229",
-    "created_at": "2026-01-30T07:59:30Z",
-    "age_penalty": 1.0,
-    "score_components": {
-      "time_activity": {
-        "sub_scores": [
-          0.0,
-          0.0,
-          0.0,
-          73.33,
-          0.0,
-          93.33
-        ],
-        "average_score": 27.78
-      },
-      "developer_activity_score": 38.17,
-      "community_activity_score": 100,
-      "raw_weighted_total": 52.56,
-      "base_total_after_age_penalty": 52.56
-    },
-    "increment_data": {
-      "inc_1d": {
-        "stars": null,
-        "forks": null,
-        "commits": null,
-        "closed_prs": null,
-        "closed_issues": null
-      },
-      "inc_3d": {
-        "stars": null,
-        "forks": null,
-        "commits": null,
-        "closed_prs": null,
-        "closed_issues": null
-      },
-      "inc_7d": {
-        "stars": null,
-        "forks": null,
-        "commits": null,
-        "closed_prs": null,
-        "closed_issues": null
-      }
-    },
-    "heat_result": {
-      "heat_1d": 26.28,
-      "heat_3d": 26.28,
-      "heat_7d": 26.28,
-      "total_heat": 26.28
-    }
-  },
-  {
-    "repo": "aiming-lab/MetaClaw",
-    "calculated_at": "20261229",
-    "created_at": "2026-03-09T13:47:13Z",
-    "age_penalty": 1.0,
-    "score_components": {
-      "time_activity": {
-        "sub_scores": [
-          0.0,
-          60.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0
-        ],
-        "average_score": 10.0
-      },
-      "developer_activity_score": 58.86,
-      "community_activity_score": 100,
-      "raw_weighted_total": 51.66,
-      "base_total_after_age_penalty": 51.66
-    },
-    "increment_data": {
-      "inc_1d": {
-        "stars": null,
-        "forks": null,
-        "commits": null,
-        "closed_prs": null,
-        "closed_issues": null
-      },
-      "inc_3d": {
-        "stars": null,
-        "forks": null,
-        "commits": null,
-        "closed_prs": null,
-        "closed_issues": null
-      },
-      "inc_7d": {
-        "stars": null,
-        "forks": null,
-        "commits": null,
-        "closed_prs": null,
-        "closed_issues": null
-      }
-    },
-    "heat_result": {
-      "heat_1d": 25.83,
-      "heat_3d": 25.83,
-      "heat_7d": 25.83,
-      "total_heat": 25.83
-    }
-  },
-  {
-    "repo": "aristoteleo/PantheonOS",
-    "calculated_at": "20261229",
-    "created_at": "2025-07-30T19:54:44Z",
-    "age_penalty": 0.71,
-    "score_components": {
-      "time_activity": {
-        "sub_scores": [
-          96.67,
-          96.67,
-          0.0,
-          96.67,
-          0.0,
-          80.0
-        ],
-        "average_score": 61.67
-      },
-      "developer_activity_score": 57.43,
-      "community_activity_score": 100,
-      "raw_weighted_total": 71.9,
-      "base_total_after_age_penalty": 51.05
-    },
-    "increment_data": {
-      "inc_1d": {
-        "stars": null,
-        "forks": null,
-        "commits": null,
-        "closed_prs": null,
-        "closed_issues": null
-      },
-      "inc_3d": {
-        "stars": null,
-        "forks": null,
-        "commits": null,
-        "closed_prs": null,
-        "closed_issues": null
-      },
-      "inc_7d": {
-        "stars": null,
-        "forks": null,
-        "commits": null,
-        "closed_prs": null,
-        "closed_issues": null
-      }
-    },
-    "heat_result": {
-      "heat_1d": 25.52,
-      "heat_3d": 25.52,
-      "heat_7d": 25.52,
-      "total_heat": 25.52
-    }
-  },
-  {
-    "repo": "wentorai/research-plugins",
-    "calculated_at": "20261229",
-    "created_at": "2026-03-09T14:01:59Z",
-    "age_penalty": 1.0,
-    "score_components": {
-      "time_activity": {
-        "sub_scores": [
-          0.0,
-          0.0,
-          0.0,
-          90.0,
-          0.0,
-          86.67
-        ],
-        "average_score": 29.44
-      },
-      "developer_activity_score": 30.0,
-      "community_activity_score": 100,
-      "raw_weighted_total": 50.78,
-      "base_total_after_age_penalty": 50.78
-    },
-    "increment_data": {
-      "inc_1d": {
-        "stars": null,
-        "forks": null,
-        "commits": null,
-        "closed_prs": null,
-        "closed_issues": null
-      },
-      "inc_3d": {
-        "stars": null,
-        "forks": null,
-        "commits": null,
-        "closed_prs": null,
-        "closed_issues": null
-      },
-      "inc_7d": {
-        "stars": null,
-        "forks": null,
-        "commits": null,
-        "closed_prs": null,
-        "closed_issues": null
-      }
-    },
-    "heat_result": {
-      "heat_1d": 25.39,
-      "heat_3d": 25.39,
-      "heat_7d": 25.39,
-      "total_heat": 25.39
-    }
-  },
-  {
-    "repo": "wentorai/Research-Claw",
-    "calculated_at": "20261229",
-    "created_at": "2026-03-09T07:54:53Z",
-    "age_penalty": 1.0,
-    "score_components": {
-      "time_activity": {
-        "sub_scores": [
-          0.0,
-          0.0,
-          0.0,
-          70.0,
-          0.0,
-          0.0
-        ],
-        "average_score": 11.67
-      },
-      "developer_activity_score": 48.73,
-      "community_activity_score": 100,
-      "raw_weighted_total": 49.29,
-      "base_total_after_age_penalty": 49.29
-    },
-    "increment_data": {
-      "inc_1d": {
-        "stars": null,
-        "forks": null,
-        "commits": null,
-        "closed_prs": null,
-        "closed_issues": null
-      },
-      "inc_3d": {
-        "stars": null,
-        "forks": null,
-        "commits": null,
-        "closed_prs": null,
-        "closed_issues": null
-      },
-      "inc_7d": {
-        "stars": null,
-        "forks": null,
-        "commits": null,
-        "closed_prs": null,
-        "closed_issues": null
-      }
-    },
-    "heat_result": {
-      "heat_1d": 24.64,
-      "heat_3d": 24.64,
-      "heat_7d": 24.64,
-      "total_heat": 24.64
+      "heat_1d": 27.34,
+      "heat_3d": 27.34,
+      "heat_7d": 27.34,
+      "total_heat": 27.34
     }
   },
   {
@@ -1882,16 +1622,16 @@
           0.0,
           0.0,
           0.0,
-          0.0,
+          100.0,
           0.0,
           80.0
         ],
-        "average_score": 13.33
+        "average_score": 30.0
       },
       "developer_activity_score": 41.43,
       "community_activity_score": 100,
-      "raw_weighted_total": 47.76,
-      "base_total_after_age_penalty": 47.76
+      "raw_weighted_total": 54.43,
+      "base_total_after_age_penalty": 54.43
     },
     "increment_data": {
       "inc_1d": {
@@ -1917,10 +1657,322 @@
       }
     },
     "heat_result": {
-      "heat_1d": 23.88,
-      "heat_3d": 23.88,
-      "heat_7d": 23.88,
-      "total_heat": 23.88
+      "heat_1d": 27.21,
+      "heat_3d": 27.21,
+      "heat_7d": 27.21,
+      "total_heat": 27.21
+    }
+  },
+  {
+    "repo": "aristoteleo/PantheonOS",
+    "calculated_at": "20261229",
+    "created_at": "2025-07-30T19:54:44Z",
+    "age_penalty": 0.71,
+    "score_components": {
+      "time_activity": {
+        "sub_scores": [
+          100.0,
+          100.0,
+          0.0,
+          100.0,
+          0.0,
+          100.0
+        ],
+        "average_score": 66.67
+      },
+      "developer_activity_score": 56.99,
+      "community_activity_score": 100,
+      "raw_weighted_total": 73.76,
+      "base_total_after_age_penalty": 52.37
+    },
+    "increment_data": {
+      "inc_1d": {
+        "stars": null,
+        "forks": null,
+        "commits": null,
+        "closed_prs": null,
+        "closed_issues": null
+      },
+      "inc_3d": {
+        "stars": null,
+        "forks": null,
+        "commits": null,
+        "closed_prs": null,
+        "closed_issues": null
+      },
+      "inc_7d": {
+        "stars": null,
+        "forks": null,
+        "commits": null,
+        "closed_prs": null,
+        "closed_issues": null
+      }
+    },
+    "heat_result": {
+      "heat_1d": 26.19,
+      "heat_3d": 26.19,
+      "heat_7d": 26.19,
+      "total_heat": 26.19
+    }
+  },
+  {
+    "repo": "Leey21/awesome-ai-research-writing",
+    "calculated_at": "20261229",
+    "created_at": "2026-01-30T07:59:30Z",
+    "age_penalty": 1.0,
+    "score_components": {
+      "time_activity": {
+        "sub_scores": [
+          0.0,
+          0.0,
+          0.0,
+          70.0,
+          0.0,
+          93.33
+        ],
+        "average_score": 27.22
+      },
+      "developer_activity_score": 38.17,
+      "community_activity_score": 100,
+      "raw_weighted_total": 52.34,
+      "base_total_after_age_penalty": 52.34
+    },
+    "increment_data": {
+      "inc_1d": {
+        "stars": null,
+        "forks": null,
+        "commits": null,
+        "closed_prs": null,
+        "closed_issues": null
+      },
+      "inc_3d": {
+        "stars": null,
+        "forks": null,
+        "commits": null,
+        "closed_prs": null,
+        "closed_issues": null
+      },
+      "inc_7d": {
+        "stars": null,
+        "forks": null,
+        "commits": null,
+        "closed_prs": null,
+        "closed_issues": null
+      }
+    },
+    "heat_result": {
+      "heat_1d": 26.17,
+      "heat_3d": 26.17,
+      "heat_7d": 26.17,
+      "total_heat": 26.17
+    }
+  },
+  {
+    "repo": "aiming-lab/MetaClaw",
+    "calculated_at": "20261229",
+    "created_at": "2026-03-09T13:47:13Z",
+    "age_penalty": 1.0,
+    "score_components": {
+      "time_activity": {
+        "sub_scores": [
+          0.0,
+          56.67,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "average_score": 9.44
+      },
+      "developer_activity_score": 58.86,
+      "community_activity_score": 100,
+      "raw_weighted_total": 51.44,
+      "base_total_after_age_penalty": 51.44
+    },
+    "increment_data": {
+      "inc_1d": {
+        "stars": null,
+        "forks": null,
+        "commits": null,
+        "closed_prs": null,
+        "closed_issues": null
+      },
+      "inc_3d": {
+        "stars": null,
+        "forks": null,
+        "commits": null,
+        "closed_prs": null,
+        "closed_issues": null
+      },
+      "inc_7d": {
+        "stars": null,
+        "forks": null,
+        "commits": null,
+        "closed_prs": null,
+        "closed_issues": null
+      }
+    },
+    "heat_result": {
+      "heat_1d": 25.72,
+      "heat_3d": 25.72,
+      "heat_7d": 25.72,
+      "total_heat": 25.72
+    }
+  },
+  {
+    "repo": "wentorai/research-plugins",
+    "calculated_at": "20261229",
+    "created_at": "2026-03-09T14:01:59Z",
+    "age_penalty": 1.0,
+    "score_components": {
+      "time_activity": {
+        "sub_scores": [
+          0.0,
+          0.0,
+          0.0,
+          86.67,
+          0.0,
+          83.33
+        ],
+        "average_score": 28.33
+      },
+      "developer_activity_score": 30.0,
+      "community_activity_score": 100,
+      "raw_weighted_total": 50.33,
+      "base_total_after_age_penalty": 50.33
+    },
+    "increment_data": {
+      "inc_1d": {
+        "stars": null,
+        "forks": null,
+        "commits": null,
+        "closed_prs": null,
+        "closed_issues": null
+      },
+      "inc_3d": {
+        "stars": null,
+        "forks": null,
+        "commits": null,
+        "closed_prs": null,
+        "closed_issues": null
+      },
+      "inc_7d": {
+        "stars": null,
+        "forks": null,
+        "commits": null,
+        "closed_prs": null,
+        "closed_issues": null
+      }
+    },
+    "heat_result": {
+      "heat_1d": 25.17,
+      "heat_3d": 25.17,
+      "heat_7d": 25.17,
+      "total_heat": 25.17
+    }
+  },
+  {
+    "repo": "K-Dense-AI/claude-scientific-writer",
+    "calculated_at": "20261229",
+    "created_at": "2025-10-27T06:52:45Z",
+    "age_penalty": 0.88,
+    "score_components": {
+      "time_activity": {
+        "sub_scores": [
+          0.0,
+          100.0,
+          0.0,
+          0.0,
+          0.0,
+          83.33
+        ],
+        "average_score": 30.56
+      },
+      "developer_activity_score": 45.13,
+      "community_activity_score": 100,
+      "raw_weighted_total": 55.76,
+      "base_total_after_age_penalty": 49.07
+    },
+    "increment_data": {
+      "inc_1d": {
+        "stars": null,
+        "forks": null,
+        "commits": null,
+        "closed_prs": null,
+        "closed_issues": null
+      },
+      "inc_3d": {
+        "stars": null,
+        "forks": null,
+        "commits": null,
+        "closed_prs": null,
+        "closed_issues": null
+      },
+      "inc_7d": {
+        "stars": null,
+        "forks": null,
+        "commits": null,
+        "closed_prs": null,
+        "closed_issues": null
+      }
+    },
+    "heat_result": {
+      "heat_1d": 24.53,
+      "heat_3d": 24.53,
+      "heat_7d": 24.53,
+      "total_heat": 24.53
+    }
+  },
+  {
+    "repo": "wentorai/Research-Claw",
+    "calculated_at": "20261229",
+    "created_at": "2026-03-09T07:54:53Z",
+    "age_penalty": 1.0,
+    "score_components": {
+      "time_activity": {
+        "sub_scores": [
+          0.0,
+          0.0,
+          0.0,
+          66.67,
+          0.0,
+          0.0
+        ],
+        "average_score": 11.11
+      },
+      "developer_activity_score": 48.73,
+      "community_activity_score": 100,
+      "raw_weighted_total": 49.06,
+      "base_total_after_age_penalty": 49.06
+    },
+    "increment_data": {
+      "inc_1d": {
+        "stars": null,
+        "forks": null,
+        "commits": null,
+        "closed_prs": null,
+        "closed_issues": null
+      },
+      "inc_3d": {
+        "stars": null,
+        "forks": null,
+        "commits": null,
+        "closed_prs": null,
+        "closed_issues": null
+      },
+      "inc_7d": {
+        "stars": null,
+        "forks": null,
+        "commits": null,
+        "closed_prs": null,
+        "closed_issues": null
+      }
+    },
+    "heat_result": {
+      "heat_1d": 24.53,
+      "heat_3d": 24.53,
+      "heat_7d": 24.53,
+      "total_heat": 24.53
     }
   },
   {
@@ -1936,14 +1988,14 @@
           0.0,
           0.0,
           0.0,
-          73.33
+          70.0
         ],
-        "average_score": 12.22
+        "average_score": 11.67
       },
       "developer_activity_score": 40.0,
       "community_activity_score": 100,
-      "raw_weighted_total": 46.89,
-      "base_total_after_age_penalty": 46.89
+      "raw_weighted_total": 46.67,
+      "base_total_after_age_penalty": 46.67
     },
     "increment_data": {
       "inc_1d": {
@@ -1969,10 +2021,10 @@
       }
     },
     "heat_result": {
-      "heat_1d": 23.44,
-      "heat_3d": 23.44,
-      "heat_7d": 23.44,
-      "total_heat": 23.44
+      "heat_1d": 23.33,
+      "heat_3d": 23.33,
+      "heat_7d": 23.33,
+      "total_heat": 23.33
     }
   },
   {
@@ -2038,16 +2090,16 @@
           0.0,
           0.0,
           0.0,
-          86.67,
+          83.33,
           0.0,
-          86.67
+          83.33
         ],
-        "average_score": 28.89
+        "average_score": 27.78
       },
       "developer_activity_score": 13.33,
       "community_activity_score": 100,
-      "raw_weighted_total": 45.56,
-      "base_total_after_age_penalty": 45.56
+      "raw_weighted_total": 45.11,
+      "base_total_after_age_penalty": 45.11
     },
     "increment_data": {
       "inc_1d": {
@@ -2073,17 +2125,17 @@
       }
     },
     "heat_result": {
-      "heat_1d": 22.78,
-      "heat_3d": 22.78,
-      "heat_7d": 22.78,
-      "total_heat": 22.78
+      "heat_1d": 22.56,
+      "heat_3d": 22.56,
+      "heat_7d": 22.56,
+      "total_heat": 22.56
     }
   },
   {
     "repo": "mshumer/autonomous-researcher",
     "calculated_at": "20261229",
     "created_at": "2025-11-19T17:55:50Z",
-    "age_penalty": 0.93,
+    "age_penalty": 0.92,
     "score_components": {
       "time_activity": {
         "sub_scores": [
@@ -2092,14 +2144,14 @@
           0.0,
           0.0,
           0.0,
-          90.0
+          86.67
         ],
-        "average_score": 15.0
+        "average_score": 14.44
       },
       "developer_activity_score": 40.0,
       "community_activity_score": 100,
-      "raw_weighted_total": 48.0,
-      "base_total_after_age_penalty": 44.64
+      "raw_weighted_total": 47.78,
+      "base_total_after_age_penalty": 43.96
     },
     "increment_data": {
       "inc_1d": {
@@ -2125,17 +2177,17 @@
       }
     },
     "heat_result": {
-      "heat_1d": 22.32,
-      "heat_3d": 22.32,
-      "heat_7d": 22.32,
-      "total_heat": 22.32
+      "heat_1d": 21.98,
+      "heat_3d": 21.98,
+      "heat_7d": 21.98,
+      "total_heat": 21.98
     }
   },
   {
     "repo": "NomaDamas/AutoRAG-Research",
     "calculated_at": "20261229",
     "created_at": "2025-11-14T08:09:33Z",
-    "age_penalty": 0.92,
+    "age_penalty": 0.91,
     "score_components": {
       "time_activity": {
         "sub_scores": [
@@ -2151,7 +2203,7 @@
       "developer_activity_score": 94.53,
       "community_activity_score": 62.3,
       "raw_weighted_total": 47.05,
-      "base_total_after_age_penalty": 43.28
+      "base_total_after_age_penalty": 42.81
     },
     "increment_data": {
       "inc_1d": {
@@ -2177,10 +2229,10 @@
       }
     },
     "heat_result": {
-      "heat_1d": 21.64,
-      "heat_3d": 21.64,
-      "heat_7d": 21.64,
-      "total_heat": 21.64
+      "heat_1d": 21.41,
+      "heat_3d": 21.41,
+      "heat_7d": 21.41,
+      "total_heat": 21.41
     }
   },
   {
@@ -2244,18 +2296,18 @@
       "time_activity": {
         "sub_scores": [
           100.0,
+          93.33,
           100.0,
-          96.67,
           100.0,
-          96.67,
+          93.33,
           100.0
         ],
-        "average_score": 98.89
+        "average_score": 97.78
       },
-      "developer_activity_score": 93.22,
+      "developer_activity_score": 96.23,
       "community_activity_score": 100,
-      "raw_weighted_total": 97.52,
-      "base_total_after_age_penalty": 40.96
+      "raw_weighted_total": 97.98,
+      "base_total_after_age_penalty": 41.15
     },
     "increment_data": {
       "inc_1d": {
@@ -2281,10 +2333,10 @@
       }
     },
     "heat_result": {
-      "heat_1d": 20.48,
-      "heat_3d": 20.48,
-      "heat_7d": 20.48,
-      "total_heat": 20.48
+      "heat_1d": 20.58,
+      "heat_3d": 20.58,
+      "heat_7d": 20.58,
+      "total_heat": 20.58
     }
   },
   {
@@ -2347,19 +2399,19 @@
     "score_components": {
       "time_activity": {
         "sub_scores": [
-          13.33,
+          10.0,
           0.0,
           0.0,
           0.0,
           0.0,
           0.0
         ],
-        "average_score": 2.22
+        "average_score": 1.67
       },
       "developer_activity_score": 30.0,
       "community_activity_score": 100,
-      "raw_weighted_total": 39.89,
-      "base_total_after_age_penalty": 39.89
+      "raw_weighted_total": 39.67,
+      "base_total_after_age_penalty": 39.67
     },
     "increment_data": {
       "inc_1d": {
@@ -2385,62 +2437,10 @@
       }
     },
     "heat_result": {
-      "heat_1d": 19.94,
-      "heat_3d": 19.94,
-      "heat_7d": 19.94,
-      "total_heat": 19.94
-    }
-  },
-  {
-    "repo": "YihongT/CoAutoResearch",
-    "calculated_at": "20261229",
-    "created_at": "2026-06-16T03:24:19Z",
-    "age_penalty": 1.0,
-    "score_components": {
-      "time_activity": {
-        "sub_scores": [
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0
-        ],
-        "average_score": 0.0
-      },
-      "developer_activity_score": 90.0,
-      "community_activity_score": 42.8,
-      "raw_weighted_total": 39.84,
-      "base_total_after_age_penalty": 39.84
-    },
-    "increment_data": {
-      "inc_1d": {
-        "stars": null,
-        "forks": null,
-        "commits": null,
-        "closed_prs": null,
-        "closed_issues": null
-      },
-      "inc_3d": {
-        "stars": null,
-        "forks": null,
-        "commits": null,
-        "closed_prs": null,
-        "closed_issues": null
-      },
-      "inc_7d": {
-        "stars": null,
-        "forks": null,
-        "commits": null,
-        "closed_prs": null,
-        "closed_issues": null
-      }
-    },
-    "heat_result": {
-      "heat_1d": 19.92,
-      "heat_3d": 19.92,
-      "heat_7d": 19.92,
-      "total_heat": 19.92
+      "heat_1d": 19.83,
+      "heat_3d": 19.83,
+      "heat_7d": 19.83,
+      "total_heat": 19.83
     }
   },
   {
@@ -2456,14 +2456,14 @@
           0.0,
           0.0,
           0.0,
-          83.33
+          80.0
         ],
-        "average_score": 13.89
+        "average_score": 13.33
       },
       "developer_activity_score": 8.57,
       "community_activity_score": 100,
-      "raw_weighted_total": 38.13,
-      "base_total_after_age_penalty": 38.13
+      "raw_weighted_total": 37.9,
+      "base_total_after_age_penalty": 37.9
     },
     "increment_data": {
       "inc_1d": {
@@ -2489,10 +2489,10 @@
       }
     },
     "heat_result": {
-      "heat_1d": 19.06,
-      "heat_3d": 19.06,
-      "heat_7d": 19.06,
-      "total_heat": 19.06
+      "heat_1d": 18.95,
+      "heat_3d": 18.95,
+      "heat_7d": 18.95,
+      "total_heat": 18.95
     }
   },
   {
@@ -2560,14 +2560,14 @@
           0.0,
           0.0,
           0.0,
-          73.33
+          70.0
         ],
-        "average_score": 12.22
+        "average_score": 11.67
       },
       "developer_activity_score": 8.0,
       "community_activity_score": 100,
-      "raw_weighted_total": 37.29,
-      "base_total_after_age_penalty": 37.29
+      "raw_weighted_total": 37.07,
+      "base_total_after_age_penalty": 37.07
     },
     "increment_data": {
       "inc_1d": {
@@ -2593,10 +2593,10 @@
       }
     },
     "heat_result": {
-      "heat_1d": 18.64,
-      "heat_3d": 18.64,
-      "heat_7d": 18.64,
-      "total_heat": 18.64
+      "heat_1d": 18.53,
+      "heat_3d": 18.53,
+      "heat_7d": 18.53,
+      "total_heat": 18.53
     }
   },
   {
@@ -2660,18 +2660,18 @@
       "time_activity": {
         "sub_scores": [
           0.0,
-          53.33,
+          50.0,
           0.0,
           0.0,
           0.0,
           0.0
         ],
-        "average_score": 8.89
+        "average_score": 8.33
       },
       "developer_activity_score": 5.0,
       "community_activity_score": 100,
-      "raw_weighted_total": 35.06,
-      "base_total_after_age_penalty": 35.06
+      "raw_weighted_total": 34.83,
+      "base_total_after_age_penalty": 34.83
     },
     "increment_data": {
       "inc_1d": {
@@ -2697,62 +2697,10 @@
       }
     },
     "heat_result": {
-      "heat_1d": 17.53,
-      "heat_3d": 17.53,
-      "heat_7d": 17.53,
-      "total_heat": 17.53
-    }
-  },
-  {
-    "repo": "Lin-zhijie/grant-master",
-    "calculated_at": "20261229",
-    "created_at": "2026-06-27T10:49:07Z",
-    "age_penalty": 1.0,
-    "score_components": {
-      "time_activity": {
-        "sub_scores": [
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0
-        ],
-        "average_score": 0.0
-      },
-      "developer_activity_score": 60.0,
-      "community_activity_score": 55.65,
-      "raw_weighted_total": 34.7,
-      "base_total_after_age_penalty": 34.7
-    },
-    "increment_data": {
-      "inc_1d": {
-        "stars": null,
-        "forks": null,
-        "commits": null,
-        "closed_prs": null,
-        "closed_issues": null
-      },
-      "inc_3d": {
-        "stars": null,
-        "forks": null,
-        "commits": null,
-        "closed_prs": null,
-        "closed_issues": null
-      },
-      "inc_7d": {
-        "stars": null,
-        "forks": null,
-        "commits": null,
-        "closed_prs": null,
-        "closed_issues": null
-      }
-    },
-    "heat_result": {
-      "heat_1d": 17.35,
-      "heat_3d": 17.35,
-      "heat_7d": 17.35,
-      "total_heat": 17.35
+      "heat_1d": 17.42,
+      "heat_3d": 17.42,
+      "heat_7d": 17.42,
+      "total_heat": 17.42
     }
   },
   {
@@ -2773,9 +2721,9 @@
         "average_score": 0.0
       },
       "developer_activity_score": 100,
-      "community_activity_score": 62.75,
-      "raw_weighted_total": 48.82,
-      "base_total_after_age_penalty": 32.22
+      "community_activity_score": 63.1,
+      "raw_weighted_total": 48.93,
+      "base_total_after_age_penalty": 32.29
     },
     "increment_data": {
       "inc_1d": {
@@ -2801,10 +2749,10 @@
       }
     },
     "heat_result": {
-      "heat_1d": 16.11,
-      "heat_3d": 16.11,
-      "heat_7d": 16.11,
-      "total_heat": 16.11
+      "heat_1d": 16.15,
+      "heat_3d": 16.15,
+      "heat_7d": 16.15,
+      "total_heat": 16.15
     }
   },
   {
@@ -3068,58 +3016,6 @@
     }
   },
   {
-    "repo": "nanoAgentTeam/research-claw",
-    "calculated_at": "20261229",
-    "created_at": "2026-03-14T05:17:06Z",
-    "age_penalty": 1.0,
-    "score_components": {
-      "time_activity": {
-        "sub_scores": [
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          60.0
-        ],
-        "average_score": 10.0
-      },
-      "developer_activity_score": 34.29,
-      "community_activity_score": 51.8,
-      "raw_weighted_total": 29.83,
-      "base_total_after_age_penalty": 29.83
-    },
-    "increment_data": {
-      "inc_1d": {
-        "stars": null,
-        "forks": null,
-        "commits": null,
-        "closed_prs": null,
-        "closed_issues": null
-      },
-      "inc_3d": {
-        "stars": null,
-        "forks": null,
-        "commits": null,
-        "closed_prs": null,
-        "closed_issues": null
-      },
-      "inc_7d": {
-        "stars": null,
-        "forks": null,
-        "commits": null,
-        "closed_prs": null,
-        "closed_issues": null
-      }
-    },
-    "heat_result": {
-      "heat_1d": 14.91,
-      "heat_3d": 14.91,
-      "heat_7d": 14.91,
-      "total_heat": 14.91
-    }
-  },
-  {
     "repo": "Noietch/ResearchClaw",
     "calculated_at": "20261229",
     "created_at": "2026-03-04T09:17:08Z",
@@ -3179,19 +3075,19 @@
     "score_components": {
       "time_activity": {
         "sub_scores": [
-          36.67,
+          33.33,
           0.0,
           0.0,
-          63.33,
-          56.67,
-          100.0
+          60.0,
+          53.33,
+          96.67
         ],
-        "average_score": 42.78
+        "average_score": 40.56
       },
       "developer_activity_score": 36.06,
       "community_activity_score": 100,
-      "raw_weighted_total": 57.93,
-      "base_total_after_age_penalty": 28.39
+      "raw_weighted_total": 57.04,
+      "base_total_after_age_penalty": 27.95
     },
     "increment_data": {
       "inc_1d": {
@@ -3217,10 +3113,62 @@
       }
     },
     "heat_result": {
-      "heat_1d": 14.19,
-      "heat_3d": 14.19,
-      "heat_7d": 14.19,
-      "total_heat": 14.19
+      "heat_1d": 13.98,
+      "heat_3d": 13.98,
+      "heat_7d": 13.98,
+      "total_heat": 13.98
+    }
+  },
+  {
+    "repo": "snap-stanford/Biomni",
+    "calculated_at": "20261229",
+    "created_at": "2025-03-19T21:06:53Z",
+    "age_penalty": 0.45,
+    "score_components": {
+      "time_activity": {
+        "sub_scores": [
+          0.0,
+          100.0,
+          0.0,
+          100.0,
+          0.0,
+          100.0
+        ],
+        "average_score": 50.0
+      },
+      "developer_activity_score": 38.59,
+      "community_activity_score": 100,
+      "raw_weighted_total": 61.58,
+      "base_total_after_age_penalty": 27.71
+    },
+    "increment_data": {
+      "inc_1d": {
+        "stars": null,
+        "forks": null,
+        "commits": null,
+        "closed_prs": null,
+        "closed_issues": null
+      },
+      "inc_3d": {
+        "stars": null,
+        "forks": null,
+        "commits": null,
+        "closed_prs": null,
+        "closed_issues": null
+      },
+      "inc_7d": {
+        "stars": null,
+        "forks": null,
+        "commits": null,
+        "closed_prs": null,
+        "closed_issues": null
+      }
+    },
+    "heat_result": {
+      "heat_1d": 13.85,
+      "heat_3d": 13.85,
+      "heat_7d": 13.85,
+      "total_heat": 13.85
     }
   },
   {
@@ -3286,16 +3234,16 @@
           0.0,
           0.0,
           0.0,
-          36.67,
+          33.33,
           0.0,
           0.0
         ],
-        "average_score": 6.11
+        "average_score": 5.56
       },
       "developer_activity_score": 10.0,
       "community_activity_score": 100,
-      "raw_weighted_total": 35.44,
-      "base_total_after_age_penalty": 26.58
+      "raw_weighted_total": 35.22,
+      "base_total_after_age_penalty": 26.42
     },
     "increment_data": {
       "inc_1d": {
@@ -3321,10 +3269,62 @@
       }
     },
     "heat_result": {
-      "heat_1d": 13.29,
-      "heat_3d": 13.29,
-      "heat_7d": 13.29,
-      "total_heat": 13.29
+      "heat_1d": 13.21,
+      "heat_3d": 13.21,
+      "heat_7d": 13.21,
+      "total_heat": 13.21
+    }
+  },
+  {
+    "repo": "InternScience/DrClaw",
+    "calculated_at": "20261229",
+    "created_at": "2026-03-11T14:52:01Z",
+    "age_penalty": 1.0,
+    "score_components": {
+      "time_activity": {
+        "sub_scores": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "average_score": 0.0
+      },
+      "developer_activity_score": 16.67,
+      "community_activity_score": 64.2,
+      "raw_weighted_total": 24.26,
+      "base_total_after_age_penalty": 24.26
+    },
+    "increment_data": {
+      "inc_1d": {
+        "stars": null,
+        "forks": null,
+        "commits": null,
+        "closed_prs": null,
+        "closed_issues": null
+      },
+      "inc_3d": {
+        "stars": null,
+        "forks": null,
+        "commits": null,
+        "closed_prs": null,
+        "closed_issues": null
+      },
+      "inc_7d": {
+        "stars": null,
+        "forks": null,
+        "commits": null,
+        "closed_prs": null,
+        "closed_issues": null
+      }
+    },
+    "heat_result": {
+      "heat_1d": 12.13,
+      "heat_3d": 12.13,
+      "heat_7d": 12.13,
+      "total_heat": 12.13
     }
   },
   {
@@ -3388,18 +3388,18 @@
       "time_activity": {
         "sub_scores": [
           0.0,
-          73.33,
-          56.67,
+          70.0,
+          53.33,
           100.0,
           0.0,
-          96.67
+          100.0
         ],
-        "average_score": 54.44
+        "average_score": 53.89
       },
-      "developer_activity_score": 72.09,
+      "developer_activity_score": 71.9,
       "community_activity_score": 100,
-      "raw_weighted_total": 73.4,
-      "base_total_after_age_penalty": 22.02
+      "raw_weighted_total": 73.13,
+      "base_total_after_age_penalty": 21.94
     },
     "increment_data": {
       "inc_1d": {
@@ -3425,10 +3425,10 @@
       }
     },
     "heat_result": {
-      "heat_1d": 11.01,
-      "heat_3d": 11.01,
-      "heat_7d": 11.01,
-      "total_heat": 11.01
+      "heat_1d": 10.97,
+      "heat_3d": 10.97,
+      "heat_7d": 10.97,
+      "total_heat": 10.97
     }
   },
   {
@@ -3491,19 +3491,19 @@
     "score_components": {
       "time_activity": {
         "sub_scores": [
-          36.67,
-          96.67,
-          36.67,
-          63.33,
+          33.33,
+          93.33,
+          33.33,
+          60.0,
           0.0,
-          100.0
+          96.67
         ],
-        "average_score": 55.56
+        "average_score": 52.78
       },
       "developer_activity_score": 44.66,
       "community_activity_score": 100,
-      "raw_weighted_total": 65.62,
-      "base_total_after_age_penalty": 19.69
+      "raw_weighted_total": 64.51,
+      "base_total_after_age_penalty": 19.35
     },
     "increment_data": {
       "inc_1d": {
@@ -3529,10 +3529,10 @@
       }
     },
     "heat_result": {
-      "heat_1d": 9.84,
-      "heat_3d": 9.84,
-      "heat_7d": 9.84,
-      "total_heat": 9.84
+      "heat_1d": 9.68,
+      "heat_3d": 9.68,
+      "heat_7d": 9.68,
+      "total_heat": 9.68
     }
   },
   {
@@ -3548,14 +3548,14 @@
           0.0,
           0.0,
           0.0,
-          30.0
+          26.67
         ],
-        "average_score": 5.0
+        "average_score": 4.44
       },
       "developer_activity_score": 32.0,
       "community_activity_score": 25.2,
-      "raw_weighted_total": 19.16,
-      "base_total_after_age_penalty": 19.16
+      "raw_weighted_total": 18.94,
+      "base_total_after_age_penalty": 18.94
     },
     "increment_data": {
       "inc_1d": {
@@ -3581,10 +3581,62 @@
       }
     },
     "heat_result": {
-      "heat_1d": 9.58,
-      "heat_3d": 9.58,
-      "heat_7d": 9.58,
-      "total_heat": 9.58
+      "heat_1d": 9.47,
+      "heat_3d": 9.47,
+      "heat_7d": 9.47,
+      "total_heat": 9.47
+    }
+  },
+  {
+    "repo": "Alibaba-NLP/DeepResearch",
+    "calculated_at": "20261229",
+    "created_at": "2025-01-09T11:07:35Z",
+    "age_penalty": 0.32,
+    "score_components": {
+      "time_activity": {
+        "sub_scores": [
+          0.0,
+          0.0,
+          0.0,
+          100.0,
+          0.0,
+          96.67
+        ],
+        "average_score": 32.78
+      },
+      "developer_activity_score": 50.16,
+      "community_activity_score": 100,
+      "raw_weighted_total": 58.16,
+      "base_total_after_age_penalty": 18.61
+    },
+    "increment_data": {
+      "inc_1d": {
+        "stars": null,
+        "forks": null,
+        "commits": null,
+        "closed_prs": null,
+        "closed_issues": null
+      },
+      "inc_3d": {
+        "stars": null,
+        "forks": null,
+        "commits": null,
+        "closed_prs": null,
+        "closed_issues": null
+      },
+      "inc_7d": {
+        "stars": null,
+        "forks": null,
+        "commits": null,
+        "closed_prs": null,
+        "closed_issues": null
+      }
+    },
+    "heat_result": {
+      "heat_1d": 9.31,
+      "heat_3d": 9.31,
+      "heat_7d": 9.31,
+      "total_heat": 9.31
     }
   },
   {
@@ -3600,14 +3652,14 @@
           0.0,
           0.0,
           0.0,
-          73.33
+          70.0
         ],
-        "average_score": 12.22
+        "average_score": 11.67
       },
       "developer_activity_score": 89.77,
       "community_activity_score": 100,
-      "raw_weighted_total": 61.82,
-      "base_total_after_age_penalty": 18.55
+      "raw_weighted_total": 61.6,
+      "base_total_after_age_penalty": 18.48
     },
     "increment_data": {
       "inc_1d": {
@@ -3633,114 +3685,10 @@
       }
     },
     "heat_result": {
-      "heat_1d": 9.27,
-      "heat_3d": 9.27,
-      "heat_7d": 9.27,
-      "total_heat": 9.27
-    }
-  },
-  {
-    "repo": "qzzqzzb/OpenClaudeScience",
-    "calculated_at": "20261229",
-    "created_at": "2026-07-01T06:38:07Z",
-    "age_penalty": 1.0,
-    "score_components": {
-      "time_activity": {
-        "sub_scores": [
-          0.0,
-          83.33,
-          0.0,
-          0.0,
-          0.0,
-          0.0
-        ],
-        "average_score": 13.89
-      },
-      "developer_activity_score": 0.0,
-      "community_activity_score": 43.15,
-      "raw_weighted_total": 18.5,
-      "base_total_after_age_penalty": 18.5
-    },
-    "increment_data": {
-      "inc_1d": {
-        "stars": null,
-        "forks": null,
-        "commits": null,
-        "closed_prs": null,
-        "closed_issues": null
-      },
-      "inc_3d": {
-        "stars": null,
-        "forks": null,
-        "commits": null,
-        "closed_prs": null,
-        "closed_issues": null
-      },
-      "inc_7d": {
-        "stars": null,
-        "forks": null,
-        "commits": null,
-        "closed_prs": null,
-        "closed_issues": null
-      }
-    },
-    "heat_result": {
-      "heat_1d": 9.25,
-      "heat_3d": 9.25,
-      "heat_7d": 9.25,
-      "total_heat": 9.25
-    }
-  },
-  {
-    "repo": "Alibaba-NLP/DeepResearch",
-    "calculated_at": "20261229",
-    "created_at": "2025-01-09T11:07:35Z",
-    "age_penalty": 0.32,
-    "score_components": {
-      "time_activity": {
-        "sub_scores": [
-          0.0,
-          0.0,
-          0.0,
-          86.67,
-          0.0,
-          100.0
-        ],
-        "average_score": 31.11
-      },
-      "developer_activity_score": 50.7,
-      "community_activity_score": 100,
-      "raw_weighted_total": 57.65,
-      "base_total_after_age_penalty": 18.45
-    },
-    "increment_data": {
-      "inc_1d": {
-        "stars": null,
-        "forks": null,
-        "commits": null,
-        "closed_prs": null,
-        "closed_issues": null
-      },
-      "inc_3d": {
-        "stars": null,
-        "forks": null,
-        "commits": null,
-        "closed_prs": null,
-        "closed_issues": null
-      },
-      "inc_7d": {
-        "stars": null,
-        "forks": null,
-        "commits": null,
-        "closed_prs": null,
-        "closed_issues": null
-      }
-    },
-    "heat_result": {
-      "heat_1d": 9.22,
-      "heat_3d": 9.22,
-      "heat_7d": 9.22,
-      "total_heat": 9.22
+      "heat_1d": 9.24,
+      "heat_3d": 9.24,
+      "heat_7d": 9.24,
+      "total_heat": 9.24
     }
   },
   {
@@ -3752,18 +3700,18 @@
       "time_activity": {
         "sub_scores": [
           0.0,
-          13.33,
+          10.0,
           0.0,
           0.0,
           53.33,
           30.0
         ],
-        "average_score": 16.11
+        "average_score": 15.56
       },
       "developer_activity_score": 80.26,
       "community_activity_score": 100,
-      "raw_weighted_total": 60.52,
-      "base_total_after_age_penalty": 18.16
+      "raw_weighted_total": 60.3,
+      "base_total_after_age_penalty": 18.09
     },
     "increment_data": {
       "inc_1d": {
@@ -3789,10 +3737,10 @@
       }
     },
     "heat_result": {
-      "heat_1d": 9.08,
-      "heat_3d": 9.08,
-      "heat_7d": 9.08,
-      "total_heat": 9.08
+      "heat_1d": 9.05,
+      "heat_3d": 9.05,
+      "heat_7d": 9.05,
+      "total_heat": 9.05
     }
   },
   {
@@ -3804,18 +3752,18 @@
       "time_activity": {
         "sub_scores": [
           0.0,
-          56.67,
+          53.33,
           0.0,
-          13.33,
-          73.33,
-          100.0
+          10.0,
+          70.0,
+          96.67
         ],
-        "average_score": 40.56
+        "average_score": 38.33
       },
       "developer_activity_score": 34.63,
       "community_activity_score": 100,
-      "raw_weighted_total": 56.61,
-      "base_total_after_age_penalty": 18.12
+      "raw_weighted_total": 55.72,
+      "base_total_after_age_penalty": 17.83
     },
     "increment_data": {
       "inc_1d": {
@@ -3841,10 +3789,10 @@
       }
     },
     "heat_result": {
-      "heat_1d": 9.06,
-      "heat_3d": 9.06,
-      "heat_7d": 9.06,
-      "total_heat": 9.06
+      "heat_1d": 8.92,
+      "heat_3d": 8.92,
+      "heat_7d": 8.92,
+      "total_heat": 8.92
     }
   },
   {
@@ -3856,18 +3804,18 @@
       "time_activity": {
         "sub_scores": [
           0.0,
-          56.67,
+          53.33,
           0.0,
           0.0,
           0.0,
-          96.67
+          93.33
         ],
-        "average_score": 25.56
+        "average_score": 24.44
       },
       "developer_activity_score": 0.0,
       "community_activity_score": 100,
-      "raw_weighted_total": 40.22,
-      "base_total_after_age_penalty": 17.7
+      "raw_weighted_total": 39.78,
+      "base_total_after_age_penalty": 17.5
     },
     "increment_data": {
       "inc_1d": {
@@ -3893,10 +3841,10 @@
       }
     },
     "heat_result": {
-      "heat_1d": 8.85,
-      "heat_3d": 8.85,
-      "heat_7d": 8.85,
-      "total_heat": 8.85
+      "heat_1d": 8.75,
+      "heat_3d": 8.75,
+      "heat_7d": 8.75,
+      "total_heat": 8.75
     }
   },
   {
@@ -4111,7 +4059,7 @@
     "repo": "HKUDS/Auto-Deep-Research",
     "calculated_at": "20261229",
     "created_at": "2025-02-16T05:28:50Z",
-    "age_penalty": 0.4,
+    "age_penalty": 0.39,
     "score_components": {
       "time_activity": {
         "sub_scores": [
@@ -4127,7 +4075,7 @@
       "developer_activity_score": 2.22,
       "community_activity_score": 100,
       "raw_weighted_total": 37.11,
-      "base_total_after_age_penalty": 14.84
+      "base_total_after_age_penalty": 14.47
     },
     "increment_data": {
       "inc_1d": {
@@ -4153,10 +4101,10 @@
       }
     },
     "heat_result": {
-      "heat_1d": 7.42,
-      "heat_3d": 7.42,
-      "heat_7d": 7.42,
-      "total_heat": 7.42
+      "heat_1d": 7.24,
+      "heat_3d": 7.24,
+      "heat_7d": 7.24,
+      "total_heat": 7.24
     }
   },
   {
@@ -4316,58 +4264,6 @@
     }
   },
   {
-    "repo": "AutoResearch/autora",
-    "calculated_at": "20261229",
-    "created_at": "2020-05-06T19:00:20Z",
-    "age_penalty": 0.3,
-    "score_components": {
-      "time_activity": {
-        "sub_scores": [
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0
-        ],
-        "average_score": 0.0
-      },
-      "developer_activity_score": 91.44,
-      "community_activity_score": 43.0,
-      "raw_weighted_total": 40.33,
-      "base_total_after_age_penalty": 12.1
-    },
-    "increment_data": {
-      "inc_1d": {
-        "stars": null,
-        "forks": null,
-        "commits": null,
-        "closed_prs": null,
-        "closed_issues": null
-      },
-      "inc_3d": {
-        "stars": null,
-        "forks": null,
-        "commits": null,
-        "closed_prs": null,
-        "closed_issues": null
-      },
-      "inc_7d": {
-        "stars": null,
-        "forks": null,
-        "commits": null,
-        "closed_prs": null,
-        "closed_issues": null
-      }
-    },
-    "heat_result": {
-      "heat_1d": 6.05,
-      "heat_3d": 6.05,
-      "heat_7d": 6.05,
-      "total_heat": 6.05
-    }
-  },
-  {
     "repo": "NoviScl/Automated-AI-Researcher",
     "calculated_at": "20261229",
     "created_at": "2026-01-12T17:42:27Z",
@@ -4524,58 +4420,6 @@
     }
   },
   {
-    "repo": "yxbian23/research-mate",
-    "calculated_at": "20261229",
-    "created_at": "2026-03-17T00:45:27Z",
-    "age_penalty": 1.0,
-    "score_components": {
-      "time_activity": {
-        "sub_scores": [
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0
-        ],
-        "average_score": 0.0
-      },
-      "developer_activity_score": 0.0,
-      "community_activity_score": 24.8,
-      "raw_weighted_total": 7.44,
-      "base_total_after_age_penalty": 7.44
-    },
-    "increment_data": {
-      "inc_1d": {
-        "stars": null,
-        "forks": null,
-        "commits": null,
-        "closed_prs": null,
-        "closed_issues": null
-      },
-      "inc_3d": {
-        "stars": null,
-        "forks": null,
-        "commits": null,
-        "closed_prs": null,
-        "closed_issues": null
-      },
-      "inc_7d": {
-        "stars": null,
-        "forks": null,
-        "commits": null,
-        "closed_prs": null,
-        "closed_issues": null
-      }
-    },
-    "heat_result": {
-      "heat_1d": 3.72,
-      "heat_3d": 3.72,
-      "heat_7d": 3.72,
-      "total_heat": 3.72
-    }
-  },
-  {
     "repo": "Noel-Research-Group/Robochem_Flex",
     "calculated_at": "20261229",
     "created_at": "2026-02-06T09:58:30Z",
@@ -4680,9 +4524,9 @@
     }
   },
   {
-    "repo": "ResearAI/OpenScience",
+    "repo": "open-fars/openfars",
     "calculated_at": "20261229",
-    "created_at": "2026-07-02T07:43:52Z",
+    "created_at": "2026-02-26T10:37:52Z",
     "age_penalty": 1.0,
     "score_components": {
       "time_activity": {
@@ -4697,9 +4541,9 @@
         "average_score": 0.0
       },
       "developer_activity_score": 0.0,
-      "community_activity_score": 14.15,
-      "raw_weighted_total": 4.25,
-      "base_total_after_age_penalty": 4.25
+      "community_activity_score": 16.0,
+      "raw_weighted_total": 4.8,
+      "base_total_after_age_penalty": 4.8
     },
     "increment_data": {
       "inc_1d": {
@@ -4725,10 +4569,10 @@
       }
     },
     "heat_result": {
-      "heat_1d": 2.12,
-      "heat_3d": 2.12,
-      "heat_7d": 2.12,
-      "total_heat": 2.12
+      "heat_1d": 2.4,
+      "heat_3d": 2.4,
+      "heat_7d": 2.4,
+      "total_heat": 2.4
     }
   },
   {
@@ -4888,6 +4732,58 @@
     }
   },
   {
+    "repo": "vukrosic/auto-research",
+    "calculated_at": "20261229",
+    "created_at": "2026-03-22T02:47:24Z",
+    "age_penalty": 1.0,
+    "score_components": {
+      "time_activity": {
+        "sub_scores": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "average_score": 0.0
+      },
+      "developer_activity_score": 0.0,
+      "community_activity_score": 8.2,
+      "raw_weighted_total": 2.46,
+      "base_total_after_age_penalty": 2.46
+    },
+    "increment_data": {
+      "inc_1d": {
+        "stars": null,
+        "forks": null,
+        "commits": null,
+        "closed_prs": null,
+        "closed_issues": null
+      },
+      "inc_3d": {
+        "stars": null,
+        "forks": null,
+        "commits": null,
+        "closed_prs": null,
+        "closed_issues": null
+      },
+      "inc_7d": {
+        "stars": null,
+        "forks": null,
+        "commits": null,
+        "closed_prs": null,
+        "closed_issues": null
+      }
+    },
+    "heat_result": {
+      "heat_1d": 1.23,
+      "heat_3d": 1.23,
+      "heat_7d": 1.23,
+      "total_heat": 1.23
+    }
+  },
+  {
     "repo": "TobiasBlask/open-paper-machine",
     "calculated_at": "20261229",
     "created_at": "2026-02-21T07:40:13Z",
@@ -4940,58 +4836,6 @@
     }
   },
   {
-    "repo": "whotto/AI_Automated_Research_Workflow",
-    "calculated_at": "20261229",
-    "created_at": "2025-02-21T07:09:52Z",
-    "age_penalty": 0.41,
-    "score_components": {
-      "time_activity": {
-        "sub_scores": [
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0
-        ],
-        "average_score": 0.0
-      },
-      "developer_activity_score": 0.0,
-      "community_activity_score": 15.75,
-      "raw_weighted_total": 4.72,
-      "base_total_after_age_penalty": 1.94
-    },
-    "increment_data": {
-      "inc_1d": {
-        "stars": null,
-        "forks": null,
-        "commits": null,
-        "closed_prs": null,
-        "closed_issues": null
-      },
-      "inc_3d": {
-        "stars": null,
-        "forks": null,
-        "commits": null,
-        "closed_prs": null,
-        "closed_issues": null
-      },
-      "inc_7d": {
-        "stars": null,
-        "forks": null,
-        "commits": null,
-        "closed_prs": null,
-        "closed_issues": null
-      }
-    },
-    "heat_result": {
-      "heat_1d": 0.97,
-      "heat_3d": 0.97,
-      "heat_7d": 0.97,
-      "total_heat": 0.97
-    }
-  },
-  {
     "repo": "albert-ying/autonomous-lab",
     "calculated_at": "20261229",
     "created_at": "2026-02-13T15:08:53Z",
@@ -5041,6 +4885,58 @@
       "heat_3d": 0.95,
       "heat_7d": 0.95,
       "total_heat": 0.95
+    }
+  },
+  {
+    "repo": "whotto/AI_Automated_Research_Workflow",
+    "calculated_at": "20261229",
+    "created_at": "2025-02-21T07:09:52Z",
+    "age_penalty": 0.4,
+    "score_components": {
+      "time_activity": {
+        "sub_scores": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "average_score": 0.0
+      },
+      "developer_activity_score": 0.0,
+      "community_activity_score": 15.75,
+      "raw_weighted_total": 4.72,
+      "base_total_after_age_penalty": 1.89
+    },
+    "increment_data": {
+      "inc_1d": {
+        "stars": null,
+        "forks": null,
+        "commits": null,
+        "closed_prs": null,
+        "closed_issues": null
+      },
+      "inc_3d": {
+        "stars": null,
+        "forks": null,
+        "commits": null,
+        "closed_prs": null,
+        "closed_issues": null
+      },
+      "inc_7d": {
+        "stars": null,
+        "forks": null,
+        "commits": null,
+        "closed_prs": null,
+        "closed_issues": null
+      }
+    },
+    "heat_result": {
+      "heat_1d": 0.94,
+      "heat_3d": 0.94,
+      "heat_7d": 0.94,
+      "total_heat": 0.94
     }
   },
   {
@@ -5145,6 +5041,58 @@
       "heat_3d": 0.69,
       "heat_7d": 0.69,
       "total_heat": 0.69
+    }
+  },
+  {
+    "repo": "Biajin-PKU/ScholarForge",
+    "calculated_at": "20261229",
+    "created_at": "2026-03-18T13:50:03Z",
+    "age_penalty": 1.0,
+    "score_components": {
+      "time_activity": {
+        "sub_scores": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "average_score": 0.0
+      },
+      "developer_activity_score": 0.0,
+      "community_activity_score": 4.55,
+      "raw_weighted_total": 1.36,
+      "base_total_after_age_penalty": 1.36
+    },
+    "increment_data": {
+      "inc_1d": {
+        "stars": null,
+        "forks": null,
+        "commits": null,
+        "closed_prs": null,
+        "closed_issues": null
+      },
+      "inc_3d": {
+        "stars": null,
+        "forks": null,
+        "commits": null,
+        "closed_prs": null,
+        "closed_issues": null
+      },
+      "inc_7d": {
+        "stars": null,
+        "forks": null,
+        "commits": null,
+        "closed_prs": null,
+        "closed_issues": null
+      }
+    },
+    "heat_result": {
+      "heat_1d": 0.68,
+      "heat_3d": 0.68,
+      "heat_7d": 0.68,
+      "total_heat": 0.68
     }
   },
   {
@@ -5301,58 +5249,6 @@
       "heat_3d": 0.18,
       "heat_7d": 0.18,
       "total_heat": 0.18
-    }
-  },
-  {
-    "repo": "JMGamma/autoBioResearch",
-    "calculated_at": "20261229",
-    "created_at": "2026-03-20T21:13:00Z",
-    "age_penalty": 1.0,
-    "score_components": {
-      "time_activity": {
-        "sub_scores": [
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0
-        ],
-        "average_score": 0.0
-      },
-      "developer_activity_score": 0.0,
-      "community_activity_score": 0.7,
-      "raw_weighted_total": 0.21,
-      "base_total_after_age_penalty": 0.21
-    },
-    "increment_data": {
-      "inc_1d": {
-        "stars": null,
-        "forks": null,
-        "commits": null,
-        "closed_prs": null,
-        "closed_issues": null
-      },
-      "inc_3d": {
-        "stars": null,
-        "forks": null,
-        "commits": null,
-        "closed_prs": null,
-        "closed_issues": null
-      },
-      "inc_7d": {
-        "stars": null,
-        "forks": null,
-        "commits": null,
-        "closed_prs": null,
-        "closed_issues": null
-      }
-    },
-    "heat_result": {
-      "heat_1d": 0.11,
-      "heat_3d": 0.11,
-      "heat_7d": 0.11,
-      "total_heat": 0.11
     }
   },
   {
@@ -5515,6 +5411,58 @@
     "repo": "parle-ai/auto-research",
     "calculated_at": "20261229",
     "created_at": "2026-03-28T17:51:00Z",
+    "age_penalty": 1.0,
+    "score_components": {
+      "time_activity": {
+        "sub_scores": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "average_score": 0.0
+      },
+      "developer_activity_score": 0.0,
+      "community_activity_score": 0.0,
+      "raw_weighted_total": 0.0,
+      "base_total_after_age_penalty": 0.0
+    },
+    "increment_data": {
+      "inc_1d": {
+        "stars": null,
+        "forks": null,
+        "commits": null,
+        "closed_prs": null,
+        "closed_issues": null
+      },
+      "inc_3d": {
+        "stars": null,
+        "forks": null,
+        "commits": null,
+        "closed_prs": null,
+        "closed_issues": null
+      },
+      "inc_7d": {
+        "stars": null,
+        "forks": null,
+        "commits": null,
+        "closed_prs": null,
+        "closed_issues": null
+      }
+    },
+    "heat_result": {
+      "heat_1d": 0.0,
+      "heat_3d": 0.0,
+      "heat_7d": 0.0,
+      "total_heat": 0.0
+    }
+  },
+  {
+    "repo": "tomoto0/auto-research",
+    "calculated_at": "20261229",
+    "created_at": "2026-03-26T20:58:32Z",
     "age_penalty": 1.0,
     "score_components": {
       "time_activity": {
